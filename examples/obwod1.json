@@ -1,0 +1,13 @@
+{
+  "zrodlo": { "napiecie": 12 },
+  "uklad": {
+    "typ": "szereg",
+    "elementy": [
+      { "typ": "rezystor", "id": "R1", "wartosc": 100 },
+      { "typ": "rownolegle", "elementy": [
+        { "typ": "rezystor", "id": "R2", "wartosc": 200 },
+        { "typ": "rezystor", "id": "R3", "wartosc": 300 }
+      ]}
+    ]
+  }
+}
