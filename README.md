@@ -28,3 +28,6 @@ commit:
 - Dodanie pipeline wydania dla Windows
 - Dodaj testy polaczenia rownoleglego i zaktualizuj CMake
 - Dodano sprawdzenie rezystancji oraz identyfikatora
+- dodaj testy obwodu
+- dodaj testy do klasy wynik
+- dodaj testy dla metody rodziel
