@@ -18,9 +18,11 @@ TEST(Zrodlo, UjemneToBlad) {
 }
 
 TEST(Zrodlo, NieskonczonoscToBlad) {
-    EXPECT_THROW(Zrodlo(std::numeric_limits<double>::infinity()), BladObwodu);
+    const double inf = std::numeric_limits<double>::infinity();
+    EXPECT_THROW(Zrodlo{inf}, BladObwodu);
 }
 
 TEST(Zrodlo, NaNToBlad) {
-    EXPECT_THROW(Zrodlo(std::nan("")), BladObwodu);
+    const double nan = std::nan("");
+    EXPECT_THROW(Zrodlo{nan}, BladObwodu);
 }
